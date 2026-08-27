@@ -4,9 +4,7 @@
 
 ---
 
-## 📸 Preview
 
-![Mission Log Screenshot](https://raw.githubusercontent.com/aneesatariq-1/mission-log-task-console/main/screenshots/demo.png)
 
 ---
 
