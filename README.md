@@ -35,4 +35,4 @@ No build tools or external dependencies are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/aneesatariq-1/mission-log-task-console.git](https://github.com/aneesatariq-1/mission-log-task-console.git)
+  git clone [https://github.com/aneesatariq-1/archtechnologies-task1.git]
